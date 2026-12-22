@@ -13,6 +13,7 @@ import {
 
 const meta = {
   title: 'Components/Card',
+  tags: ['organism'],
   component: Card,
   args: { size: 'default' },
   argTypes: { size: { control: 'inline-radio', options: ['default', 'sm'] } },
@@ -30,8 +31,8 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
-export const Small: Story = { args: { size: 'sm' } }
+export const Default: Story = { tags: ['variant'] }
+export const Small: Story = { tags: ['variant'], args: { size: 'sm' } }
 
 export const WithActionAndFooter: Story = {
   render: (args) => (

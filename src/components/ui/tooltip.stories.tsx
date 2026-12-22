@@ -18,6 +18,7 @@ function TideTooltip({ side, defaultOpen }: Args) {
 
 const meta = {
   title: 'Components/Tooltip',
+  tags: ['atom'],
   component: TideTooltip,
   args: { side: 'top' },
   argTypes: { side: { control: 'inline-radio', options: ['top', 'right', 'bottom', 'left'] } },
@@ -27,7 +28,7 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 export const Default: Story = {}
-export const Top: Story = { args: { defaultOpen: true } }
-export const Right: Story = { args: { side: 'right', defaultOpen: true } }
-export const Bottom: Story = { args: { side: 'bottom', defaultOpen: true } }
-export const Left: Story = { args: { side: 'left', defaultOpen: true } }
+export const Top: Story = { tags: ['state'], args: { defaultOpen: true } }
+export const Right: Story = { tags: ['variant'], args: { side: 'right', defaultOpen: true } }
+export const Bottom: Story = { tags: ['variant'], args: { side: 'bottom', defaultOpen: true } }
+export const Left: Story = { tags: ['variant'], args: { side: 'left', defaultOpen: true } }

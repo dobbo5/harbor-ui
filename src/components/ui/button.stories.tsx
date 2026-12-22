@@ -7,6 +7,7 @@ const variants = ['default', 'outline', 'secondary', 'ghost', 'destructive', 'li
 
 const meta = {
   title: 'Components/Button',
+  tags: ['atom'],
   component: Button,
   args: { children: 'Book a berth' },
   argTypes: {
@@ -22,15 +23,18 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
-export const Outline: Story = { args: { variant: 'outline' } }
-export const Secondary: Story = { args: { variant: 'secondary' } }
-export const Ghost: Story = { args: { variant: 'ghost' } }
-export const Destructive: Story = { args: { variant: 'destructive', children: 'Cancel booking' } }
-export const Link: Story = { args: { variant: 'link', children: 'View manifest' } }
-export const Disabled: Story = { args: { disabled: true } }
+export const Default: Story = { tags: ['variant'] }
+export const Outline: Story = { tags: ['variant'], args: { variant: 'outline' } }
+export const Secondary: Story = { tags: ['variant'], args: { variant: 'secondary' } }
+export const Ghost: Story = { tags: ['variant'], args: { variant: 'ghost' } }
+export const Destructive: Story = { tags: ['variant'], args: { variant: 'destructive', children: 'Cancel booking' } }
+export const Link: Story = { tags: ['variant'], args: { variant: 'link', children: 'View manifest' } }
+export const Disabled: Story = { tags: ['state'], args: { disabled: true } }
+
+export const Invalid: Story = { tags: ['state'], args: { 'aria-invalid': true } }
 
 export const Sizes: Story = {
+  tags: ['variant'],
   render: (args) => (
     <div className="flex flex-wrap items-center gap-3">
       <Button {...args} size="xs">Extra small</Button>
@@ -42,6 +46,7 @@ export const Sizes: Story = {
 }
 
 export const IconSizes: Story = {
+  tags: ['variant'],
   render: (args) => (
     <div className="flex items-center gap-3">
       {(['icon-xs', 'icon-sm', 'icon', 'icon-lg'] as const).map((size) => (
@@ -67,6 +72,7 @@ export const WithIcons: Story = {
 }
 
 export const Loading: Story = {
+  tags: ['state'],
   args: { disabled: true },
   render: (args) => (
     <Button {...args}>

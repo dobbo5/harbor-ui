@@ -52,6 +52,7 @@ function BerthSelect({ size, disabled, invalid, defaultValue, defaultOpen }: Arg
 
 const meta = {
   title: 'Components/Select',
+  tags: ['organism'],
   component: BerthSelect,
   argTypes: { size: { control: 'inline-radio', options: ['sm', 'default'] } },
   args: { size: 'default' },
@@ -60,12 +61,13 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
-export const Small: Story = { args: { size: 'sm' } }
-export const Selected: Story = { args: { defaultValue: 'north-2' } }
-export const Disabled: Story = { args: { disabled: true } }
-export const Invalid: Story = { args: { invalid: true } }
+export const Default: Story = { tags: ['variant'] }
+export const Small: Story = { tags: ['variant'], args: { size: 'sm' } }
+export const Selected: Story = { tags: ['state'], args: { defaultValue: 'north-2' } }
+export const Disabled: Story = { tags: ['state'], args: { disabled: true } }
+export const Invalid: Story = { tags: ['state'], args: { invalid: true } }
 export const Open: Story = {
+  tags: ['state'],
   args: { defaultOpen: true },
   parameters: { docs: { story: { inline: false, iframeHeight: 320 } } },
 }

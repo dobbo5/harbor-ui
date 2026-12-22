@@ -7,6 +7,7 @@ const variants = ['default', 'secondary', 'destructive', 'outline', 'ghost', 'li
 
 const meta = {
   title: 'Components/Badge',
+  tags: ['atom'],
   component: Badge,
   args: { children: 'Docked' },
   argTypes: { variant: { control: 'select', options: variants } },
@@ -15,12 +16,13 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
-export const Secondary: Story = { args: { variant: 'secondary', children: 'Scheduled' } }
-export const Destructive: Story = { args: { variant: 'destructive', children: 'Delayed' } }
-export const Outline: Story = { args: { variant: 'outline', children: 'Draft' } }
-export const Ghost: Story = { args: { variant: 'ghost', children: 'Archived' } }
-export const Link: Story = { args: { variant: 'link', children: 'Details' } }
+export const Default: Story = { tags: ['variant'] }
+export const Secondary: Story = { tags: ['variant'], args: { variant: 'secondary', children: 'Scheduled' } }
+export const Destructive: Story = { tags: ['variant'], args: { variant: 'destructive', children: 'Delayed' } }
+export const Outline: Story = { tags: ['variant'], args: { variant: 'outline', children: 'Draft' } }
+export const Ghost: Story = { tags: ['variant'], args: { variant: 'ghost', children: 'Archived' } }
+export const Link: Story = { tags: ['variant'], args: { variant: 'link', children: 'Details' } }
+export const Invalid: Story = { tags: ['state'], args: { 'aria-invalid': true } }
 export const WithIcon: Story = {
   render: (args) => (
     <Badge {...args}>

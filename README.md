@@ -21,7 +21,7 @@ Requires Node 26 and pnpm.
 
 | Path | Content |
 | --- | --- |
-| `src/index.css` | Theme: CSS variables for light (`:root`) and dark (`.dark`), mapped with `@theme inline` |
+| `src/theme.css` | Theme: CSS variables for light (`:root`) and dark (`.dark`), mapped with `@theme inline` |
 | `src/components/ui/` | Components and their stories |
 | `.storybook/` | Storybook configuration, light/dark toolbar switch |
 | `components.json` | shadcn CLI configuration |
@@ -39,7 +39,7 @@ pnpm dlx shadcn@latest add accordion
 
 ## Theming
 
-Colours use OKLCH. Change the variables in `src/index.css`; components pick them up through
+Colours use OKLCH. Change the variables in `src/theme.css`; components pick them up through
 Tailwind utilities such as `bg-primary` and `text-muted-foreground`. Headings use Manrope, body
 text uses Inter.
 

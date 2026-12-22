@@ -42,6 +42,7 @@ function Pager({ page, pages }: Args) {
 
 const meta = {
   title: 'Components/Pagination',
+  tags: ['organism'],
   component: Pager,
   args: { page: 2, pages: 3 },
 } satisfies Meta<typeof Pager>
@@ -50,5 +51,5 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 export const Default: Story = {}
-export const FirstPage: Story = { args: { page: 1 } }
+export const FirstPage: Story = { tags: ['state'], args: { page: 1 } }
 export const ManyPages: Story = { args: { page: 6, pages: 12 } }

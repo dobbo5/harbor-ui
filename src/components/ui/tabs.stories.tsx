@@ -20,6 +20,7 @@ function PortTabs({ variant, orientation }: Args) {
 
 const meta = {
   title: 'Components/Tabs',
+  tags: ['organism'],
   component: PortTabs,
   args: { variant: 'default', orientation: 'horizontal' },
   argTypes: {
@@ -31,6 +32,6 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
-export const Line: Story = { args: { variant: 'line' } }
-export const Vertical: Story = { args: { orientation: 'vertical' } }
+export const Default: Story = { tags: ['variant'] }
+export const Line: Story = { tags: ['variant'], args: { variant: 'line' } }
+export const Vertical: Story = { tags: ['variant'], args: { orientation: 'vertical' } }

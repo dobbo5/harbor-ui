@@ -15,6 +15,7 @@ const picture = `data:image/svg+xml,${encodeURIComponent(
 
 const meta = {
   title: 'Components/Avatar',
+  tags: ['atom'],
   component: Avatar,
   args: { size: 'default' },
   argTypes: { size: { control: 'inline-radio', options: ['sm', 'default', 'lg'] } },
@@ -29,11 +30,12 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Image: Story = {}
-export const Small: Story = { args: { size: 'sm' } }
-export const Large: Story = { args: { size: 'lg' } }
+export const Image: Story = { tags: ['variant'] }
+export const Small: Story = { tags: ['variant'], args: { size: 'sm' } }
+export const Large: Story = { tags: ['variant'], args: { size: 'lg' } }
 
 export const Fallback: Story = {
+  tags: ['state'],
   render: (args) => (
     <Avatar {...args}>
       <AvatarFallback>HM</AvatarFallback>
@@ -42,6 +44,7 @@ export const Fallback: Story = {
 }
 
 export const WithBadge: Story = {
+  tags: ['state'],
   render: (args) => (
     <Avatar {...args}>
       <AvatarFallback>HM</AvatarFallback>

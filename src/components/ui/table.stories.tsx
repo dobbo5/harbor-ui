@@ -72,6 +72,7 @@ function ArrivalsTable({ selected, footer, empty }: Args) {
 
 const meta = {
   title: 'Components/Table',
+  tags: ['organism'],
   component: ArrivalsTable,
 } satisfies Meta<typeof ArrivalsTable>
 
@@ -80,5 +81,5 @@ type Story = StoryObj<typeof meta>
 
 export const Default: Story = {}
 export const WithFooter: Story = { args: { footer: true } }
-export const SelectedRow: Story = { args: { selected: true } }
-export const Empty: Story = { args: { empty: true } }
+export const SelectedRow: Story = { tags: ['state'], args: { selected: true } }
+export const Empty: Story = { tags: ['state'], args: { empty: true } }

@@ -6,6 +6,7 @@ import { Button } from './button'
 
 const meta = {
   title: 'Components/Alert',
+  tags: ['organism'],
   component: Alert,
   argTypes: { variant: { control: 'inline-radio', options: ['default', 'destructive'] } },
   args: { variant: 'default' },
@@ -21,9 +22,10 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {}
+export const Default: Story = { tags: ['variant'] }
 
 export const Destructive: Story = {
+  tags: ['variant'],
   args: { variant: 'destructive' },
   render: (args) => (
     <Alert {...args} className="w-96">
