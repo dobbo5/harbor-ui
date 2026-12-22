@@ -15,6 +15,7 @@ const picture = `data:image/svg+xml,${encodeURIComponent(
 
 const meta = {
   title: 'Components/Avatar',
+  tags: ['atom'],
   component: Avatar,
   args: { size: 'default' },
   argTypes: { size: { control: 'inline-radio', options: ['sm', 'default', 'lg'] } },

@@ -72,6 +72,7 @@ function ArrivalsTable({ selected, footer, empty }: Args) {
 
 const meta = {
   title: 'Components/Table',
+  tags: ['organism'],
   component: ArrivalsTable,
 } satisfies Meta<typeof ArrivalsTable>
 
