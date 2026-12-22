@@ -13,6 +13,7 @@ import {
 
 const meta = {
   title: 'Components/Card',
+  tags: ['organism'],
   component: Card,
   args: { size: 'default' },
   argTypes: { size: { control: 'inline-radio', options: ['default', 'sm'] } },

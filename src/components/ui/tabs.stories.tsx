@@ -20,6 +20,7 @@ function PortTabs({ variant, orientation }: Args) {
 
 const meta = {
   title: 'Components/Tabs',
+  tags: ['organism'],
   component: PortTabs,
   args: { variant: 'default', orientation: 'horizontal' },
   argTypes: {

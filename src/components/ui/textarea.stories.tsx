@@ -4,6 +4,7 @@ import { Textarea } from './textarea'
 
 const meta = {
   title: 'Components/Textarea',
+  tags: ['atom'],
   component: Textarea,
   args: { placeholder: 'Notes for the harbour master', 'aria-label': 'Notes' },
   decorators: [(Story) => <div className="w-80"><Story /></div>],

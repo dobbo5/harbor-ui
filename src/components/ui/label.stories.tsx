@@ -5,6 +5,7 @@ import { Label } from './label'
 
 const meta = {
   title: 'Components/Label',
+  tags: ['atom'],
   component: Label,
   args: { children: 'Port of call' },
 } satisfies Meta<typeof Label>

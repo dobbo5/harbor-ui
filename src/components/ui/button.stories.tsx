@@ -7,6 +7,7 @@ const variants = ['default', 'outline', 'secondary', 'ghost', 'destructive', 'li
 
 const meta = {
   title: 'Components/Button',
+  tags: ['atom'],
   component: Button,
   args: { children: 'Book a berth' },
   argTypes: {

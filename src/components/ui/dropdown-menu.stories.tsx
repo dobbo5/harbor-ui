@@ -55,14 +55,16 @@ function ActionsMenu({ defaultOpen }: Args) {
 
 const meta = {
   title: 'Components/DropdownMenu',
+  tags: ['organism'],
   component: ActionsMenu,
 } satisfies Meta<typeof ActionsMenu>
 
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Closed: Story = {}
+export const Closed: Story = { tags: ['state'] }
 export const Open: Story = {
+  tags: ['state'],
   args: { defaultOpen: true },
   parameters: { docs: { story: { inline: false, iframeHeight: 420 } } },
 }

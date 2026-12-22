@@ -42,6 +42,7 @@ function Pager({ page, pages }: Args) {
 
 const meta = {
   title: 'Components/Pagination',
+  tags: ['organism'],
   component: Pager,
   args: { page: 2, pages: 3 },
 } satisfies Meta<typeof Pager>

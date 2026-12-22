@@ -34,6 +34,7 @@ function CancelBookingDialog({ defaultOpen, showCloseButton }: Args) {
 
 const meta = {
   title: 'Components/Dialog',
+  tags: ['organism'],
   component: CancelBookingDialog,
   args: { showCloseButton: true },
 } satisfies Meta<typeof CancelBookingDialog>
@@ -43,8 +44,8 @@ type Story = StoryObj<typeof meta>
 
 const open = { docs: { story: { inline: false, iframeHeight: 360 } } }
 
-export const Closed: Story = {}
-export const Open: Story = { args: { defaultOpen: true }, parameters: open }
+export const Closed: Story = { tags: ['state'] }
+export const Open: Story = { args: { defaultOpen: true }, parameters: open, tags: ['state'] }
 export const WithoutCloseButton: Story = {
   args: { defaultOpen: true, showCloseButton: false },
   parameters: open,

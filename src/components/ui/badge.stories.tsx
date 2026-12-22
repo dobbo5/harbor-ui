@@ -7,6 +7,7 @@ const variants = ['default', 'secondary', 'destructive', 'outline', 'ghost', 'li
 
 const meta = {
   title: 'Components/Badge',
+  tags: ['atom'],
   component: Badge,
   args: { children: 'Docked' },
   argTypes: { variant: { control: 'select', options: variants } },

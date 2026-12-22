@@ -5,6 +5,7 @@ import { Label } from './label'
 
 const meta = {
   title: 'Components/Input',
+  tags: ['atom'],
   component: Input,
   args: { placeholder: 'Vessel name', 'aria-label': 'Vessel name' },
   decorators: [(Story) => <div className="w-72"><Story /></div>],

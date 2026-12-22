@@ -11,6 +11,7 @@ const options = [
 
 const meta = {
   title: 'Components/RadioGroup',
+  tags: ['atom'],
   component: RadioGroup,
   args: { defaultValue: 'standard', 'aria-label': 'Cargo handling' },
   render: (args) => (
@@ -28,7 +29,7 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 export const Default: Story = {}
-export const NoSelection: Story = { args: { defaultValue: undefined } }
+export const NoSelection: Story = { args: { defaultValue: undefined }, tags: ['state'] }
 export const Disabled: Story = { args: { disabled: true } }
 export const Invalid: Story = {
   render: (args) => (

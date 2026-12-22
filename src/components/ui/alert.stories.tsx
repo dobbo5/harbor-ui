@@ -6,6 +6,7 @@ import { Button } from './button'
 
 const meta = {
   title: 'Components/Alert',
+  tags: ['organism'],
   component: Alert,
   argTypes: { variant: { control: 'inline-radio', options: ['default', 'destructive'] } },
   args: { variant: 'default' },
