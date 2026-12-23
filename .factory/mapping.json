@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "format": "css",
+      "files": [
+        "src/index.css"
+      ],
+      "selectors": {
+        ".dark": {
+          "colorScheme": "dark"
+        },
+        ":root": {},
+        "@theme inline": {}
+      }
+    }
+  ],
+  "libraries": [
+    {
+      "name": "variables",
+      "names": [
+        "*"
+      ]
+    },
+    {
+      "name": "theme",
+      "names": [
+        "color-*",
+        "radius-*"
+      ]
+    }
+  ],
+  "axes": [
+    {
+      "name": "colorScheme",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "default": "light"
+    }
+  ],
+  "collections": [
+    {
+      "name": "Typography",
+      "names": [
+        "font-*"
+      ],
+      "axes": []
+    },
+    {
+      "name": "Size",
+      "names": [
+        "radius"
+      ],
+      "axes": []
+    },
+    {
+      "name": "Color",
+      "names": [
+        "*"
+      ],
+      "axes": [
+        "colorScheme"
+      ]
+    },
+    {
+      "name": "theme Color",
+      "names": [
+        "color-*"
+      ],
+      "axes": []
+    },
+    {
+      "name": "theme Size",
+      "names": [
+        "radius-*"
+      ],
+      "axes": []
+    }
+  ],
+  "cssVariables": {
+    "pattern": "--{name}",
+    "separator": "-"
+  },
+  "storybook": {
+    "globals": [
+      {
+        "modes": {
+          "colorScheme": "light"
+        },
+        "globals": {
+          "theme": "light"
+        }
+      },
+      {
+        "modes": {
+          "colorScheme": "dark"
+        },
+        "globals": {
+          "theme": "dark"
+        }
+      }
+    ]
+  },
+  "roles": [
+    {
+      "role": "background",
+      "names": [
+        "background",
+        "card",
+        "popover",
+        "primary",
+        "secondary",
+        "muted",
+        "accent",
+        "destructive",
+        "sidebar",
+        "sidebar-primary",
+        "sidebar-accent",
+        "color-background",
+        "color-card",
+        "color-popover",
+        "color-primary",
+        "color-secondary",
+        "color-muted",
+        "color-accent",
+        "color-destructive",
+        "color-sidebar",
+        "color-sidebar-primary",
+        "color-sidebar-accent"
+      ]
+    },
+    {
+      "role": "text",
+      "names": [
+        "*-foreground",
+        "foreground"
+      ]
+    },
+    {
+      "role": "border",
+      "names": [
+        "border",
+        "input",
+        "sidebar-border",
+        "color-border",
+        "color-input",
+        "color-sidebar-border"
+      ]
+    }
+  ],
+  "grammar": {
+    "separator": "-",
+    "patterns": [
+      {
+        "library": "variables",
+        "segments": [
+          {
+            "name": "category",
+            "values": [
+              "accent",
+              "background",
+              "border",
+              "card",
+              "chart",
+              "destructive",
+              "font",
+              "foreground",
+              "input",
+              "muted",
+              "popover",
+              "primary",
+              "radius",
+              "ring",
+              "secondary",
+              "sidebar"
+            ]
+          },
+          {
+            "name": "name",
+            "values": [
+              "foreground",
+              "primary",
+              "accent",
+              "heading",
+              "sans",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "border",
+              "ring"
+            ],
+            "optional": true
+          },
+          {
+            "name": "variant",
+            "values": [
+              "foreground"
+            ],
+            "optional": true
+          }
+        ]
+      },
+      {
+        "library": "theme",
+        "segments": [
+          {
+            "name": "category",
+            "values": [
+              "color",
+              "radius"
+            ]
+          },
+          {
+            "name": "name",
+            "values": [
+              "sidebar",
+              "chart",
+              "accent",
+              "muted",
+              "secondary",
+              "primary",
+              "popover",
+              "card",
+              "ring",
+              "input",
+              "border",
+              "destructive",
+              "foreground",
+              "background",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "3xl",
+              "4xl"
+            ]
+          },
+          {
+            "name": "variant",
+            "values": [
+              "foreground",
+              "accent",
+              "primary",
+              "ring",
+              "border",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "optional": true
+          },
+          {
+            "name": "state",
+            "values": [
+              "foreground"
+            ],
+            "optional": true
+          }
+        ]
+      }
+    ]
+  },
+  "surfaces": [
+    {
+      "token": "background",
+      "text": [
+        "foreground"
+      ]
+    },
+    {
+      "token": "card",
+      "text": [
+        "card-foreground"
+      ]
+    },
+    {
+      "token": "popover",
+      "text": [
+        "popover-foreground"
+      ]
+    },
+    {
+      "token": "sidebar",
+      "text": [
+        "sidebar-foreground"
+      ]
+    }
+  ]
+}
