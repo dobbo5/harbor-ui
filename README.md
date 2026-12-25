@@ -46,3 +46,5 @@ text uses Inter.
 ## License
 
 MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Trial line of the live check of 2026-12-25 (é, ü, 色).
