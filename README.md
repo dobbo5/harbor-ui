@@ -46,5 +46,3 @@ text uses Inter.
 ## License
 
 MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
-
-Trial line on 13 (2026-12-25).
